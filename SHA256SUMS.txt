@@ -1,0 +1,2 @@
+8eaa654a11edd9fb3a527a75e40c12f9a143f7df3e78a543c44bc87e5f9ff376  android/B47WirelessMicrophone-v1.0.0-debug.apk
+7ad77e204c4300fa20977260ca1985fd2cac18fa9d1c6c1358c5f3335456bfe8  desktop/B47WirelessMicrophoneReceiver.exe
